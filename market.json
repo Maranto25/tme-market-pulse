@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T15:55:50+00:00",
+  "updatedAt": "2026-12-03T20:55:40+00:00",
   "updatedBy": "GitHub Actions (automatic)",
   "treasury10y": {
     "source": "fred",
@@ -45,23 +45,23 @@
     "MORTGAGE30US": {
       "source": "Freddie Mac PMMS",
       "latest": {
-        "date": "2026-11-25",
+        "date": "2026-12-03",
         "value": 7.21
       },
       "previous": {
-        "date": "2026-11-19",
-        "value": 7.28
+        "date": "2026-11-25",
+        "value": 7.21
       }
     },
     "MORTGAGE15US": {
       "source": "Freddie Mac PMMS",
       "latest": {
-        "date": "2026-11-25",
-        "value": 6.54
+        "date": "2026-12-03",
+        "value": 6.5
       },
       "previous": {
-        "date": "2026-11-19",
-        "value": 6.66
+        "date": "2026-11-25",
+        "value": 6.54
       }
     },
     "DFEDTARU": {

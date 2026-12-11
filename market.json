@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-10T15:55:06+00:00",
+  "updatedAt": "2026-12-11T06:39:35+00:00",
   "updatedBy": "GitHub Actions (automatic)",
   "treasury10y": {
     "source": "fred",
     "label": "U.S. Treasury daily par yield curve",
     "latest": {
-      "date": "2026-12-09",
-      "value": 4.92
+      "date": "2026-12-10",
+      "value": 4.93
     },
     "previous": {
-      "date": "2026-12-08",
-      "value": 5.01
+      "date": "2026-12-09",
+      "value": 4.92
     }
   },
   "oil": {
@@ -23,45 +23,45 @@
     "DGS10": {
       "source": "U.S. Treasury daily par yield curve",
       "latest": {
-        "date": "2026-12-09",
-        "value": 4.92
+        "date": "2026-12-10",
+        "value": 4.93
       },
       "previous": {
-        "date": "2026-12-08",
-        "value": 5.01
+        "date": "2026-12-09",
+        "value": 4.92
       }
     },
     "DGS2": {
       "source": "U.S. Treasury daily par yield curve",
       "latest": {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "value": 4.78
       },
       "previous": {
-        "date": "2026-12-08",
-        "value": 4.83
+        "date": "2026-12-09",
+        "value": 4.78
       }
     },
     "MORTGAGE30US": {
       "source": "Freddie Mac PMMS",
       "latest": {
-        "date": "2026-12-03",
-        "value": 7.21
+        "date": "2026-12-10",
+        "value": 7.23
       },
       "previous": {
-        "date": "2026-11-25",
+        "date": "2026-12-03",
         "value": 7.21
       }
     },
     "MORTGAGE15US": {
       "source": "Freddie Mac PMMS",
       "latest": {
-        "date": "2026-12-03",
-        "value": 6.5
+        "date": "2026-12-10",
+        "value": 6.51
       },
       "previous": {
-        "date": "2026-11-25",
-        "value": 6.54
+        "date": "2026-12-03",
+        "value": 6.5
       }
     },
     "DFEDTARU": {

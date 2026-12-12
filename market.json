@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-11T17:01:22+00:00",
+  "updatedAt": "2026-12-12T06:36:33+00:00",
   "updatedBy": "GitHub Actions (automatic)",
   "treasury10y": {
     "source": "fred",
     "label": "U.S. Treasury daily par yield curve",
     "latest": {
-      "date": "2026-12-10",
-      "value": 4.93
+      "date": "2026-12-11",
+      "value": 4.88
     },
     "previous": {
-      "date": "2026-12-09",
-      "value": 4.92
+      "date": "2026-12-10",
+      "value": 4.93
     }
   },
   "oil": {
@@ -23,22 +23,22 @@
     "DGS10": {
       "source": "U.S. Treasury daily par yield curve",
       "latest": {
-        "date": "2026-12-10",
-        "value": 4.93
+        "date": "2026-12-11",
+        "value": 4.88
       },
       "previous": {
-        "date": "2026-12-09",
-        "value": 4.92
+        "date": "2026-12-10",
+        "value": 4.93
       }
     },
     "DGS2": {
       "source": "U.S. Treasury daily par yield curve",
       "latest": {
-        "date": "2026-12-10",
-        "value": 4.78
+        "date": "2026-12-11",
+        "value": 4.74
       },
       "previous": {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "value": 4.78
       }
     },

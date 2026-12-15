@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-12T15:59:22+00:00",
+  "updatedAt": "2026-12-15T10:52:13+00:00",
   "updatedBy": "GitHub Actions (automatic)",
   "treasury10y": {
     "source": "fred",
     "label": "U.S. Treasury daily par yield curve",
     "latest": {
-      "date": "2026-12-11",
-      "value": 4.88
+      "date": "2026-12-14",
+      "value": 4.86
     },
     "previous": {
-      "date": "2026-12-10",
-      "value": 4.93
+      "date": "2026-12-11",
+      "value": 4.88
     }
   },
   "oil": {
@@ -23,23 +23,23 @@
     "DGS10": {
       "source": "U.S. Treasury daily par yield curve",
       "latest": {
-        "date": "2026-12-11",
-        "value": 4.88
+        "date": "2026-12-14",
+        "value": 4.86
       },
       "previous": {
-        "date": "2026-12-10",
-        "value": 4.93
+        "date": "2026-12-11",
+        "value": 4.88
       }
     },
     "DGS2": {
       "source": "U.S. Treasury daily par yield curve",
       "latest": {
-        "date": "2026-12-11",
-        "value": 4.74
+        "date": "2026-12-14",
+        "value": 4.72
       },
       "previous": {
-        "date": "2026-12-10",
-        "value": 4.78
+        "date": "2026-12-11",
+        "value": 4.74
       }
     },
     "MORTGAGE30US": {
@@ -67,22 +67,22 @@
     "DFEDTARU": {
       "source": "FRED DFEDTARU",
       "latest": {
-        "date": "2026-12-12",
+        "date": "2026-12-14",
         "value": 4.25
       },
       "previous": {
-        "date": "2026-12-11",
+        "date": "2026-12-13",
         "value": 4.25
       }
     },
     "DFEDTARL": {
       "source": "FRED DFEDTARL",
       "latest": {
-        "date": "2026-12-12",
+        "date": "2026-12-14",
         "value": 4.0
       },
       "previous": {
-        "date": "2026-12-11",
+        "date": "2026-12-13",
         "value": 4.0
       }
     },

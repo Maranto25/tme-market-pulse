@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T07:44:30+00:00",
+  "updatedAt": "2026-12-23T19:37:47+00:00",
   "updatedBy": "GitHub Actions (automatic)",
   "treasury10y": {
     "source": "fred",
@@ -14,9 +14,9 @@
     }
   },
   "oil": {
-    "price": 77.73,
-    "previous_close": 79.19,
-    "datetime": "2026-12-15",
+    "price": 86.64,
+    "previous_close": 84.47,
+    "datetime": "2026-12-22",
     "source": "FRED DCOILWTICO (daily spot)"
   },
   "series": {
@@ -67,34 +67,34 @@
     "DFEDTARU": {
       "source": "FRED DFEDTARU",
       "latest": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "value": 4.25
       },
       "previous": {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "value": 4.25
       }
     },
     "DFEDTARL": {
       "source": "FRED DFEDTARL",
       "latest": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "value": 4.0
       },
       "previous": {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "value": 4.0
       }
     },
     "DCOILWTICO": {
       "source": "FRED DCOILWTICO",
       "latest": {
-        "date": "2026-12-15",
-        "value": 77.73
+        "date": "2026-12-22",
+        "value": 86.64
       },
       "previous": {
-        "date": "2026-12-14",
-        "value": 79.19
+        "date": "2026-12-21",
+        "value": 84.47
       }
     }
   }

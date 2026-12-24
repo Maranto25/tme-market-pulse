@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-23T19:37:47+00:00",
+  "updatedAt": "2026-12-24T00:28:36+00:00",
   "updatedBy": "GitHub Actions (automatic)",
   "treasury10y": {
     "source": "fred",
     "label": "U.S. Treasury daily par yield curve",
     "latest": {
-      "date": "2026-12-22",
-      "value": 5.02
+      "date": "2026-12-23",
+      "value": 5.03
     },
     "previous": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "value": 5.02
     }
   },
@@ -23,23 +23,23 @@
     "DGS10": {
       "source": "U.S. Treasury daily par yield curve",
       "latest": {
-        "date": "2026-12-22",
-        "value": 5.02
+        "date": "2026-12-23",
+        "value": 5.03
       },
       "previous": {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "value": 5.02
       }
     },
     "DGS2": {
       "source": "U.S. Treasury daily par yield curve",
       "latest": {
-        "date": "2026-12-22",
-        "value": 4.85
+        "date": "2026-12-23",
+        "value": 4.86
       },
       "previous": {
-        "date": "2026-12-21",
-        "value": 4.86
+        "date": "2026-12-22",
+        "value": 4.85
       }
     },
     "MORTGAGE30US": {

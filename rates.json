@@ -1,7 +1,7 @@
 {
   "source": "Mortgage News Daily",
-  "asOf": "2026-12-24",
-  "updatedAt": "2026-12-26T07:43:14+00:00",
+  "asOf": "2026-12-28",
+  "updatedAt": "2026-12-28T23:25:03+00:00",
   "updatedBy": "GitHub Actions (automatic)",
   "rates": {
     "fixed30": {
@@ -14,11 +14,11 @@
     },
     "fha30": {
       "rate": 7.0,
-      "change": 0.01
+      "change": 0.0
     },
     "va30": {
       "rate": 7.01,
-      "change": 0.01
+      "change": 0.0
     },
     "jumbo30": {
       "rate": 7.52,

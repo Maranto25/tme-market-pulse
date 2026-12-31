@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-31T08:29:42+00:00",
+  "updatedAt": "2026-12-31T20:35:32+00:00",
   "updatedBy": "GitHub Actions (automatic)",
   "treasury10y": {
     "source": "fred",
     "label": "U.S. Treasury daily par yield curve",
     "latest": {
-      "date": "2026-12-30",
-      "value": 5.06
+      "date": "2026-12-31",
+      "value": 5.21
     },
     "previous": {
-      "date": "2026-12-29",
-      "value": 5.07
+      "date": "2026-12-30",
+      "value": 5.06
     }
   },
   "oil": {
@@ -23,66 +23,66 @@
     "DGS10": {
       "source": "U.S. Treasury daily par yield curve",
       "latest": {
-        "date": "2026-12-30",
-        "value": 5.06
+        "date": "2026-12-31",
+        "value": 5.21
       },
       "previous": {
-        "date": "2026-12-29",
-        "value": 5.07
+        "date": "2026-12-30",
+        "value": 5.06
       }
     },
     "DGS2": {
       "source": "U.S. Treasury daily par yield curve",
       "latest": {
-        "date": "2026-12-30",
-        "value": 4.83
+        "date": "2026-12-31",
+        "value": 4.98
       },
       "previous": {
-        "date": "2026-12-29",
-        "value": 4.85
+        "date": "2026-12-30",
+        "value": 4.83
       }
     },
     "MORTGAGE30US": {
       "source": "Freddie Mac PMMS",
       "latest": {
-        "date": "2026-12-24",
-        "value": 7.21
+        "date": "2026-12-31",
+        "value": 7.25
       },
       "previous": {
-        "date": "2026-12-17",
-        "value": 7.15
+        "date": "2026-12-24",
+        "value": 7.21
       }
     },
     "MORTGAGE15US": {
       "source": "Freddie Mac PMMS",
       "latest": {
-        "date": "2026-12-24",
-        "value": 6.59
+        "date": "2026-12-31",
+        "value": 6.63
       },
       "previous": {
-        "date": "2026-12-17",
-        "value": 6.55
+        "date": "2026-12-24",
+        "value": 6.59
       }
     },
     "DFEDTARU": {
       "source": "FRED DFEDTARU",
       "latest": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "value": 4.25
       },
       "previous": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "value": 4.25
       }
     },
     "DFEDTARL": {
       "source": "FRED DFEDTARL",
       "latest": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "value": 4.0
       },
       "previous": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "value": 4.0
       }
     },
